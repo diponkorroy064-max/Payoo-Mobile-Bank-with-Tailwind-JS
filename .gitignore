@@ -7,3 +7,7 @@
 venv/
 config.bat
 node_modules
+
+# IDE & Security
+*.orc
+init
